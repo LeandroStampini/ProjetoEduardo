@@ -1,0 +1,133 @@
+{
+  "exp1_cancer": {
+    "n_amostras": 569,
+    "n_atributos": 30,
+    "valores_ausentes": 0,
+    "classes": {
+      "Benigno": 357,
+      "Maligno": 212
+    },
+    "prop_maligno": 0.3726,
+    "outliers_total_linhas": 171,
+    "outliers_top5": {
+      "area error": 65,
+      "radius error": 38,
+      "perimeter error": 38,
+      "worst area": 35,
+      "smoothness error": 30
+    },
+    "assimetria_top5": {
+      "area error": 5.45,
+      "concavity error": 5.11,
+      "fractal dimension error": 3.92,
+      "perimeter error": 3.44,
+      "radius error": 3.09
+    },
+    "assimetria_mediana": 1.42,
+    "pares_corr_maior_0_9": 21,
+    "pares_totais": 435,
+    "corr_top3": {
+      "mean radius x mean perimeter": 0.998,
+      "worst radius x worst perimeter": 0.994,
+      "mean radius x mean area": 0.987
+    },
+    "atributos_descartados_corr": 10,
+    "efeito_top5": {
+      "worst concave points": 2.69,
+      "worst perimeter": 2.6,
+      "mean concave points": 2.55,
+      "worst radius": 2.54,
+      "mean perimeter": 2.29
+    },
+    "atributos_p_menor_0_05": 27,
+    "pca_bruto_var_pc1": 0.982,
+    "pca_bruto_atributo_dominante": "worst area",
+    "pca_bruto_peso_dominante": 0.852,
+    "pca_pad_var_pc1": 0.4427,
+    "pca_pad_var_pc2": 0.1897,
+    "pcs_para_90pct": 7,
+    "pcs_para_95pct": 10,
+    "modelos": {
+      "Sem padronização (30 atributos)": {
+        "media": 0.9543,
+        "dp": 0.0187
+      },
+      "Padronizado (30 atributos)": {
+        "media": 0.9737,
+        "dp": 0.0166
+      },
+      "Padronizado (sem redundantes)": {
+        "media": 0.9754,
+        "dp": 0.0129
+      },
+      "Padronizado (2 componentes PCA)": {
+        "media": 0.9508,
+        "dp": 0.0162
+      },
+      "Sem padronização (2 componentes PCA)": {
+        "media": 0.9315,
+        "dp": 0.0224
+      }
+    },
+    "acuracia_classe_majoritaria": 0.6274
+  },
+  "exp2_simpson": {
+    "n": 6000,
+    "taxa_agregada": {
+      "Homens": 0.5377,
+      "Mulheres": 0.2773
+    },
+    "or_agregada_homem_vs_mulher": 3.03,
+    "p_qui2_agregado": 2.472824736278308e-93,
+    "taxa_por_depto": {
+      "A-Homens": 0.6271,
+      "A-Mulheres": 0.65,
+      "B-Homens": 0.18,
+      "B-Mulheres": 0.1842
+    },
+    "candidatos_por_depto": {
+      "A-Homens": 2400,
+      "A-Mulheres": 600,
+      "B-Homens": 600,
+      "B-Mulheres": 2400
+    },
+    "p_fisher_A": 0.3204222584920518,
+    "p_fisher_B": 0.8595882360921084,
+    "or_por_depto_homem_vs_mulher": {
+      "A": 0.91,
+      "B": 0.97
+    },
+    "or_mantel_haenszel": 0.93
+  },
+  "exp3_diabetes": {
+    "n": 442,
+    "n_por_grupo": {
+      "Grupo 2": 235,
+      "Grupo 1": 207
+    },
+    "media_alvo": {
+      "Grupo 1": 155.7,
+      "Grupo 2": 149.0
+    },
+    "p_mannwhitney_alvo": 0.432427773770497,
+    "r2_global": 0.43,
+    "mae_global": 48.5,
+    "por_grupo": {
+      "Grupo 1": {
+        "mae": 48.4,
+        "r2": 0.462,
+        "vies_medio": -4.24
+      },
+      "Grupo 2": {
+        "mae": 48.6,
+        "r2": 0.399,
+        "vies_medio": 3.96
+      }
+    },
+    "p_mannwhitney_erro_abs": 0.8719480504591098,
+    "corr_bmi_alvo": {
+      "Grupo 1": 0.652,
+      "Grupo 2": 0.532
+    }
+  }
+}
